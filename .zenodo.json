@@ -1,0 +1,24 @@
+{
+  "title": "fecpool: pooled faecal samples for finding parasite eggs",
+  "upload_type": "software",
+  "description": "Pooled (composite) faecal samples for finding parasite eggs with a McMaster count: the number of pools and of animals per pool needed to find eggs when at least a given share of the animals excretes at least a given number of eggs per gram, the probability that a given plan finds them, and what all-negative pools exclude. No distribution of egg counts among the animals is assumed: every probability is computed for the least favourable group and is a lower limit for any group that meets the condition. Egg loss and dispersion of the counting method come from mcmaster-epg method profiles. Includes a sampling sheet for pig farms based on Kochanowski et al. 2017 (J Vet Res 61:459), a web page that runs the package in the browser, and validation by simulation and on published egg counts of individual pigs.",
+  "creators": [
+    {
+      "name": "Kochanowski, Maciej",
+      "affiliation": "Department of Bacteriology and Bacterial Animal Diseases, National Veterinary Research Institute, 57 Partyzantów Avenue, 24-100 Puławy, Poland",
+      "orcid": "0000-0002-9982-3028"
+    },
+    {
+      "name": "Dąbrowska, Joanna",
+      "affiliation": "Department of Virology and Viral Diseases of Animals, National Veterinary Research Institute, 57 Partyzantów Avenue, 24-100 Puławy, Poland",
+      "orcid": "0000-0003-2249-9829"
+    }
+  ],
+  "license": "MIT",
+  "keywords": ["faecal egg count", "pooled samples", "composite samples", "McMaster", "pigs", "veterinary parasitology", "survey design", "herd sensitivity"],
+  "related_identifiers": [
+    {"identifier": "10.1515/jvetres-2017-0053", "relation": "isSupplementTo", "scheme": "doi", "resource_type": "publication-article"},
+    {"identifier": "10.5281/zenodo.24662026", "relation": "requires", "scheme": "doi", "resource_type": "software"},
+    {"identifier": "10.6084/m9.figshare.27012388", "relation": "references", "scheme": "doi", "resource_type": "dataset"}
+  ]
+}

@@ -9,10 +9,22 @@ abstract: >-
   all-negative pools exclude. No distribution of egg counts among animals is
   assumed; egg loss and dispersion of the counting method come from
   mcmaster-epg method profiles. Includes a sampling sheet for pig farms based
-  on Kochanowski et al. 2017.
+  on Kochanowski et al. 2017 and a web page that runs the package in the
+  browser.
 type: software
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-11-30"
+doi: "10.5281/zenodo.24699361"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24699361"
+    description: "All versions (concept DOI)"
+  - type: doi
+    value: "10.5281/zenodo.24699362"
+    description: "fecpool 1.0.0"
+  - type: url
+    value: "https://maciejkochanowski.github.io/fecpool/"
+    description: "Web page that runs fecpool in the browser"
 license: MIT
 repository-code: "https://github.com/maciejkochanowski/fecpool"
 keywords:
@@ -28,6 +40,10 @@ authors:
     email: maciej.kochanowski@piwet.pulawy.pl
     orcid: "https://orcid.org/0000-0002-9982-3028"
     affiliation: "Department of Bacteriology and Bacterial Animal Diseases, National Veterinary Research Institute, 57 Partyzantów Avenue, 24-100 Puławy, Poland"
+  - family-names: Dąbrowska
+    given-names: Joanna
+    orcid: "https://orcid.org/0000-0003-2249-9829"
+    affiliation: "Department of Virology and Viral Diseases of Animals, National Veterinary Research Institute, 57 Partyzantów Avenue, 24-100 Puławy, Poland"
 references:
   - type: article
     title: "Occurrence of intestinal parasites in pigs in Poland - the influence of factors related to the production system"

@@ -1,0 +1,58 @@
+name: pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "web/**"
+      - "src/**"
+      - "pyproject.toml"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  MCMASTER_EPG_VERSION: "1.1.0"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Wheels served by the site
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip wheel --no-deps -w wheels .
+          python -m pip download --no-deps -d wheels "mcmaster-epg==${MCMASTER_EPG_VERSION}"
+      - run: python web/build_site.py --wheels wheels --out _site
+      - name: Browser tests of the site
+        run: |
+          python -m pip install wheels/*.whl pytest playwright
+          python -m playwright install --with-deps chromium
+          python -m pytest web/tests -q --wheels wheels -p no:cacheprovider
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

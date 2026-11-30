@@ -1,5 +1,7 @@
 # fecpool
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24699361.svg)](https://doi.org/10.5281/zenodo.24699361)
+
 Pooled (composite) faecal samples for finding parasite eggs with a McMaster
 count: how many pools, of how many animals each, are needed; how likely a
 given plan is to find eggs; and what all-negative pools exclude. Made for
@@ -15,6 +17,26 @@ of [mcmaster-epg](https://github.com/maciejkochanowski/mcmaster-epg).
 The age group to sample for each parasite of pigs is taken from Kochanowski
 et al. 2017 (https://doi.org/10.1515/jvetres-2017-0053), the survey of 70
 Polish farms that this software accompanies.
+
+## Run in the browser
+
+No installation needed: https://maciejkochanowski.github.io/fecpool/
+
+The page runs the fecpool package itself inside the browser (Pyodide,
+WebAssembly), so its results are those of the command line. It has one tab per
+command (`plan`, `check`, `negative`, `farm`, `targets`), shows the result as
+tables and charts with the program output, and gives the equivalent command
+under each result. Nothing you enter or upload leaves your device: the page
+sends no data to any server and uses no cookies or analytics. The first visit
+downloads the Python runtime from cdn.jsdelivr.net (about 10 to 20 seconds;
+later visits use the browser cache).
+
+The site is built from `main` by `.github/workflows/pages.yml`, which first
+runs the browser tests in `web/tests/`: every tab is calculated in the page
+and its record compared with that of the command line for the same arguments.
+To run them locally, `pip install .[web]`, `python -m playwright install
+chromium` and `python -m pytest web/tests` (add `--pyodide-dir PATH` to use a
+local copy of Pyodide instead of the CDN).
 
 ## Installation
 
@@ -165,8 +187,9 @@ excluded_prevalence(pig, pools=6, pool_size=5, threshold=200)        # 0.114
 
 ## Citation
 
-Kochanowski M. fecpool, version 1.0.0. 2026.
-https://github.com/maciejkochanowski/fecpool
+Kochanowski M, Dąbrowska J. fecpool, version 1.1.0. Zenodo; 2026.
+https://doi.org/10.5281/zenodo.24699361 (this DOI covers all versions; each
+version has its own DOI on Zenodo)
 
 Kochanowski M, Karamon J, Dąbrowska J, Dors A, Czyżewska-Dors E, Cencek T.
 Occurrence of intestinal parasites in pigs in Poland - the influence of
