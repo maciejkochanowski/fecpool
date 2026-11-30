@@ -41,7 +41,7 @@ local copy of Pyodide instead of the CDN).
 ## Installation
 
 ```bash
-pip install git+https://github.com/maciejkochanowski/fecpool
+pip install fecpool
 ```
 
 Python 3.10 or later; mcmaster-epg, NumPy and SciPy are installed with it.
