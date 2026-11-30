@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the article it accompanies."
+title: "fecpool"
+abstract: >-
+  Pooled (composite) faecal samples for finding parasite eggs with a McMaster
+  count: the number of pools and of animals per pool needed to find eggs when
+  at least a given share of the animals excretes at least a given number of
+  eggs per gram, the probability that a given plan finds them, and what
+  all-negative pools exclude. No distribution of egg counts among animals is
+  assumed; egg loss and dispersion of the counting method come from
+  mcmaster-epg method profiles. Includes a sampling sheet for pig farms based
+  on Kochanowski et al. 2017.
+type: software
+version: "1.0.0"
+date-released: "2026-11-30"
+license: MIT
+repository-code: "https://github.com/maciejkochanowski/fecpool"
+keywords:
+  - faecal egg count
+  - pooled samples
+  - McMaster
+  - pigs
+  - veterinary parasitology
+  - survey design
+authors:
+  - family-names: Kochanowski
+    given-names: Maciej
+    email: maciej.kochanowski@piwet.pulawy.pl
+    orcid: "https://orcid.org/0000-0002-9982-3028"
+    affiliation: "Department of Bacteriology and Bacterial Animal Diseases, National Veterinary Research Institute, 57 Partyzantów Avenue, 24-100 Puławy, Poland"
+references:
+  - type: article
+    title: "Occurrence of intestinal parasites in pigs in Poland - the influence of factors related to the production system"
+    authors:
+      - family-names: Kochanowski
+        given-names: Maciej
+      - family-names: Karamon
+        given-names: Jacek
+      - family-names: Dąbrowska
+        given-names: Joanna
+      - family-names: Dors
+        given-names: Arkadiusz
+      - family-names: Czyżewska-Dors
+        given-names: Ewelina
+      - family-names: Cencek
+        given-names: Tomasz
+    journal: "Journal of Veterinary Research"
+    year: 2017
+    volume: 61
+    issue: 4
+    start: 459
+    end: 466
+    doi: "10.1515/jvetres-2017-0053"
